@@ -1925,10 +1925,28 @@
       "posted_at": "2026-11-28T16:28:29.578055",
       "post_id": "102789815016785_1793659279433515",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "What Is Pine Needle Tea Good For?",
+      "url": "https://www.fullcoffeeroast.com/pine-needle-tea/",
+      "guid": "https://www.fullcoffeeroast.com/?p=101645",
+      "posted_at": "2026-11-29T04:29:41.061128",
+      "post_id": "103230134934176_1472336911740249",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Best Costco Coffee Beans (2026) \u2014 12 Tested and Ranked",
+      "url": "https://www.fluentincoffee.com/costco-coffee-beans-test-ranking/",
+      "guid": "http://127.0.0.1/costco-coffee-beans-test-ranking/",
+      "posted_at": "2026-11-29T04:29:41.061128",
+      "post_id": "102789815016785_1794237806042329",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-11-28",
-    "Fluent In Coffee": "2026-11-28"
+    "Full Coffee Roast": "2026-11-29",
+    "Fluent In Coffee": "2026-11-29"
   }
 }
