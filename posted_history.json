@@ -1961,10 +1961,28 @@
       "posted_at": "2026-11-29T16:36:59.619537",
       "post_id": "102789815016785_1794905039308939",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Drum Roaster Vs. Air Roaster: What\u2019s The Difference?",
+      "url": "https://www.fullcoffeeroast.com/drum-roaster-vs-air-roaster/",
+      "guid": "https://www.fullcoffeeroast.com/?p=45630",
+      "posted_at": "2026-11-30T04:59:51.726016",
+      "post_id": "103230134934176_1473402604967013",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Can You Use Buttermilk In Coffee? (And Why It\u2019s No Good)",
+      "url": "https://www.fluentincoffee.com/can-you-use-buttermilk-in-coffee/",
+      "guid": "http://fluent.onpressidium.com/?p=2507553",
+      "posted_at": "2026-11-30T04:59:51.726016",
+      "post_id": "102789815016785_1795480312584745",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-11-29",
-    "Fluent In Coffee": "2026-11-29"
+    "Full Coffee Roast": "2026-11-30",
+    "Fluent In Coffee": "2026-11-30"
   }
 }
