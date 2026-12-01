@@ -1997,10 +1997,28 @@
       "posted_at": "2026-11-30T20:37:08.961586",
       "post_id": "102789815016785_1796337139165729",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "5 Shocking Secrets to a Perfect Caf\u00e9 Du Monde Chicory Coffee Recipe at Home",
+      "url": "https://www.fullcoffeeroast.com/5-shocking-secrets-to-a-perfect-cafe-du-monde-chicory-coffee-recipe-at-home/",
+      "guid": "https://www.fullcoffeeroast.com/?p=164708",
+      "posted_at": "2026-12-01T12:55:30.476633",
+      "post_id": "103230134934176_1474792494828024",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "What Is A Red Eye Coffee? The Strongest Coffee Explained",
+      "url": "https://www.fluentincoffee.com/red-eye-coffee/",
+      "guid": "http://fluent.onpressidium.com/?p=1503448",
+      "posted_at": "2026-12-01T12:55:30.476633",
+      "post_id": "102789815016785_1797192172413559",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-11-30",
-    "Fluent In Coffee": "2026-11-30"
+    "Full Coffee Roast": "2026-12-01",
+    "Fluent In Coffee": "2026-12-01"
   }
 }
