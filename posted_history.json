@@ -2033,10 +2033,28 @@
       "posted_at": "2026-12-02T13:22:16.912705",
       "post_id": "102789815016785_1798446822288094",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Is It OK To Drink Day Old Coffee? 3 Important Facts",
+      "url": "https://www.fullcoffeeroast.com/is-it-ok-to-drink-day-old-coffee/",
+      "guid": "https://www.fullcoffeeroast.com/?p=18037",
+      "posted_at": "2026-12-03T17:38:27.358694",
+      "post_id": "103230134934176_1477142427926364",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "What Is Caffe Misto: Meet Your Favorite Starbucks Coffee",
+      "url": "https://www.fluentincoffee.com/caffe-misto/",
+      "guid": "http://fluent.onpressidium.com/?p=1002857",
+      "posted_at": "2026-12-03T17:38:27.358694",
+      "post_id": "102789815016785_1799940845472025",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-02",
-    "Fluent In Coffee": "2026-12-02"
+    "Full Coffee Roast": "2026-12-03",
+    "Fluent In Coffee": "2026-12-03"
   }
 }
