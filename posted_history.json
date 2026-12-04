@@ -2051,10 +2051,28 @@
       "posted_at": "2026-12-03T17:38:27.358694",
       "post_id": "102789815016785_1799940845472025",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Keurig Making Weak Coffee? This 5-Minute Fix Changed Everything",
+      "url": "https://www.fullcoffeeroast.com/keurig-making-weak-coffee/",
+      "guid": "https://www.fullcoffeeroast.com/?p=162961",
+      "posted_at": "2026-12-04T11:58:23.999959",
+      "post_id": "103230134934176_1477905234516750",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "How To Use The Inverted AeroPress Method (A Simple Guide)",
+      "url": "https://www.fluentincoffee.com/inverted-aeropress/",
+      "guid": "http://fluent.onpressidium.com/?p=3010160",
+      "posted_at": "2026-12-04T11:58:23.999959",
+      "post_id": "102789815016785_1800842308715212",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-03",
-    "Fluent In Coffee": "2026-12-03"
+    "Full Coffee Roast": "2026-12-04",
+    "Fluent In Coffee": "2026-12-04"
   }
 }
