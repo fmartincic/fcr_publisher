@@ -2087,10 +2087,28 @@
       "posted_at": "2026-12-04T22:52:15.133325",
       "post_id": "102789815016785_1801466738652769",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Can You Put Cream Cheese In Coffee? Answered",
+      "url": "https://www.fullcoffeeroast.com/can-you-put-cream-cheese-in-coffee/",
+      "guid": "https://www.fullcoffeeroast.com/?p=43245",
+      "posted_at": "2026-12-05T05:05:58.710437",
+      "post_id": "103230134934176_1478721207768486",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "The Best Puerto Rican Coffee (Top 11 Picks)",
+      "url": "https://www.fluentincoffee.com/best-puerto-rican-coffee/",
+      "guid": "http://fluent.onpressidium.com/?p=3009875",
+      "posted_at": "2026-12-05T05:05:58.710437",
+      "post_id": "102789815016785_1801769218622521",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-04",
-    "Fluent In Coffee": "2026-12-04"
+    "Full Coffee Roast": "2026-12-05",
+    "Fluent In Coffee": "2026-12-05"
   }
 }
