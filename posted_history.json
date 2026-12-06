@@ -2123,10 +2123,28 @@
       "posted_at": "2026-12-05T16:40:21.819445",
       "post_id": "102789815016785_1802423058557137",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "The Fellow Aiden: A Smart Coffee Maker That Gets the Details Right",
+      "url": "https://www.fullcoffeeroast.com/the-fellow-aiden-a-smart-coffee-maker-that-gets-the-details-right/",
+      "guid": "https://www.fullcoffeeroast.com/?p=163553",
+      "posted_at": "2026-12-06T04:46:21.157892",
+      "post_id": "103230134934176_1479844350989505",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "How Much Caffeine Is In A Nitro Cold Brew At Starbucks?",
+      "url": "https://www.fluentincoffee.com/how-much-caffeine-is-in-a-nitro-cold-brew/",
+      "guid": "http://fluent.onpressidium.com/?p=2508351",
+      "posted_at": "2026-12-06T04:46:21.157892",
+      "post_id": "102789815016785_1803004075165702",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-05",
-    "Fluent In Coffee": "2026-12-05"
+    "Full Coffee Roast": "2026-12-06",
+    "Fluent In Coffee": "2026-12-06"
   }
 }
