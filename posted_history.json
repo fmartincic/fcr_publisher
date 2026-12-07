@@ -2159,10 +2159,28 @@
       "posted_at": "2026-12-06T16:41:12.502977",
       "post_id": "102789815016785_1803681638431279",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "What Is Low Acid Coffee?",
+      "url": "https://www.fullcoffeeroast.com/what-is-low-acid-coffee/",
+      "guid": "https://www.fullcoffeeroast.com/?p=118266",
+      "posted_at": "2026-12-07T05:05:15.646595",
+      "post_id": "103230134934176_1480985930875347",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Nespresso Vertuo Next vs Plus: Which Should You Buy?",
+      "url": "https://www.fluentincoffee.com/nespresso-vertuo-next-vs-plus/",
+      "guid": "http://fluent.onpressidium.com/?p=1503978",
+      "posted_at": "2026-12-07T05:05:15.646595",
+      "post_id": "102789815016785_1804310465035063",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-06",
-    "Fluent In Coffee": "2026-12-06"
+    "Full Coffee Roast": "2026-12-07",
+    "Fluent In Coffee": "2026-12-07"
   }
 }
