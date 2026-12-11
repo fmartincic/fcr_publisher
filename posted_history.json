@@ -2267,10 +2267,28 @@
       "posted_at": "2026-12-10T11:58:18.213461",
       "post_id": "102789815016785_1808644391268337",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "13 Of The Best Snacks That Go With Coffee",
+      "url": "https://www.fullcoffeeroast.com/snacks-that-go-with-coffee/",
+      "guid": "https://www.fullcoffeeroast.com/?p=60361",
+      "posted_at": "2026-12-11T07:51:23.171919",
+      "post_id": "103230134934176_1485578580416082",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Best 8 Cup Coffee Maker: Top 5 Picks",
+      "url": "https://www.fluentincoffee.com/best-8-cup-coffee-maker/",
+      "guid": "http://fluent.onpressidium.com/?p=2505813",
+      "posted_at": "2026-12-11T07:51:23.171919",
+      "post_id": "102789815016785_1809684354497674",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-10",
-    "Fluent In Coffee": "2026-12-10"
+    "Full Coffee Roast": "2026-12-11",
+    "Fluent In Coffee": "2026-12-11"
   }
 }
