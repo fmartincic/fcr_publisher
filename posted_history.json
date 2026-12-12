@@ -2285,10 +2285,28 @@
       "posted_at": "2026-12-11T07:51:23.171919",
       "post_id": "102789815016785_1809684354497674",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "How to Froth Milk Without a Frother: 3 Methods",
+      "url": "https://www.fullcoffeeroast.com/how-to-froth-milk-without-a-frother-3-methods/",
+      "guid": "https://www.fullcoffeeroast.com/?p=163247",
+      "posted_at": "2026-12-12T00:57:33.304073",
+      "post_id": "103230134934176_1486389787001628",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Keurig Supreme Vs Supreme Plus: Which One Is Better?",
+      "url": "https://www.fluentincoffee.com/keurig-supreme-vs-supreme-plus/",
+      "guid": "http://fluent.onpressidium.com/?p=1504371",
+      "posted_at": "2026-12-12T00:57:33.304073",
+      "post_id": "102789815016785_1810640377735405",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-11",
-    "Fluent In Coffee": "2026-12-11"
+    "Full Coffee Roast": "2026-12-12",
+    "Fluent In Coffee": "2026-12-12"
   }
 }
