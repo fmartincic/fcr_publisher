@@ -2321,10 +2321,28 @@
       "posted_at": "2026-12-12T23:29:20.091554",
       "post_id": "102789815016785_1811813840951392",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Robusta Coffee Brands: What You Need To Know",
+      "url": "https://www.fullcoffeeroast.com/robusta-coffee-brands-what-you-need-to-know/",
+      "guid": "https://www.fullcoffeeroast.com/?p=164581",
+      "posted_at": "2026-12-13T10:43:10.654366",
+      "post_id": "103230134934176_1487902746850332",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Keurig Troubleshooting: How To Fix 10 Common Problems",
+      "url": "https://www.fluentincoffee.com/keurig-troubleshooting/",
+      "guid": "http://fluent.onpressidium.com/?p=1504308",
+      "posted_at": "2026-12-13T10:43:10.654366",
+      "post_id": "102789815016785_1812369080895868",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-12",
-    "Fluent In Coffee": "2026-12-12"
+    "Full Coffee Roast": "2026-12-13",
+    "Fluent In Coffee": "2026-12-13"
   }
 }
