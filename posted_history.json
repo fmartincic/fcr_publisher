@@ -2339,10 +2339,28 @@
       "posted_at": "2026-12-13T10:43:10.654366",
       "post_id": "102789815016785_1812369080895868",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Why Your Coffee Tastes Sour and How to Fix It",
+      "url": "https://www.fullcoffeeroast.com/why-your-coffee-tastes-sour-and-how-to-fix-it/",
+      "guid": "https://www.fullcoffeeroast.com/?p=165628",
+      "posted_at": "2026-12-14T05:58:32.301611",
+      "post_id": "103230134934176_1488745013432772",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Jura E8 vs ENA 8 \u2014 Which One Should You Buy?",
+      "url": "https://www.fluentincoffee.com/jura-e8-vs-ena-8-which-one-should-you-buy/",
+      "guid": "https://www.fluentincoffee.com/?p=5034251",
+      "posted_at": "2026-12-14T05:58:32.301611",
+      "post_id": "102789815016785_1813371664128943",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-13",
-    "Fluent In Coffee": "2026-12-13"
+    "Full Coffee Roast": "2026-12-14",
+    "Fluent In Coffee": "2026-12-14"
   }
 }
