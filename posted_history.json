@@ -2411,10 +2411,28 @@
       "posted_at": "2026-12-16T18:30:28.279170",
       "post_id": "102789815016785_1816679837131459",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "What Is A Good Quality Of Coffee? (Explained)",
+      "url": "https://www.fullcoffeeroast.com/quality-of-coffee/",
+      "guid": "https://www.fullcoffeeroast.com/?p=136092",
+      "posted_at": "2026-12-17T03:51:19.482648",
+      "post_id": "103230134934176_1491856279788312",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "The World\u2019s Top 15 Coffee Producing Countries",
+      "url": "https://www.fluentincoffee.com/coffee-producing-countries/",
+      "guid": "http://fluent.onpressidium.com/?p=856",
+      "posted_at": "2026-12-17T03:51:19.482648",
+      "post_id": "102789815016785_1817114767087966",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-16",
-    "Fluent In Coffee": "2026-12-16"
+    "Full Coffee Roast": "2026-12-17",
+    "Fluent In Coffee": "2026-12-17"
   }
 }
