@@ -2465,10 +2465,28 @@
       "posted_at": "2026-12-17T20:07:51.618353",
       "post_id": "102789815016785_1817993257000117",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Can You Use Almond Milk In Coffee?",
+      "url": "https://www.fullcoffeeroast.com/can-you-use-almond-milk-in-coffee/",
+      "guid": "https://www.fullcoffeeroast.com/?p=53920",
+      "posted_at": "2026-12-18T03:06:48.700733",
+      "post_id": "103230134934176_1492848349689105",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Can You Froth Oat Milk? (And How To Do It)",
+      "url": "https://www.fluentincoffee.com/can-you-froth-oat-milk/",
+      "guid": "http://fluent.onpressidium.com/?p=2506334",
+      "posted_at": "2026-12-18T03:06:48.700733",
+      "post_id": "102789815016785_1818301716969271",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-17",
-    "Fluent In Coffee": "2026-12-17"
+    "Full Coffee Roast": "2026-12-18",
+    "Fluent In Coffee": "2026-12-18"
   }
 }
