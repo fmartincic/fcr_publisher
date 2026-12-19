@@ -2519,10 +2519,28 @@
       "posted_at": "2026-12-18T20:13:20.223431",
       "post_id": "102789815016785_1819212990211477",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Why Your Coffee Grounds Stick to the Filter",
+      "url": "https://www.fullcoffeeroast.com/why-your-coffee-grounds-stick-to-the-filter/",
+      "guid": "https://www.fullcoffeeroast.com/?p=165637",
+      "posted_at": "2026-12-19T03:00:00.039929",
+      "post_id": "103230134934176_1493891999584740",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Best Caramel Starbucks Drinks: Current Menu & Orders",
+      "url": "https://www.fluentincoffee.com/caramel-starbucks-drinks/",
+      "guid": "http://fluent.onpressidium.com/?p=1505124",
+      "posted_at": "2026-12-19T03:00:00.039929",
+      "post_id": "102789815016785_1819529090179867",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-18",
-    "Fluent In Coffee": "2026-12-18"
+    "Full Coffee Roast": "2026-12-19",
+    "Fluent In Coffee": "2026-12-19"
   }
 }
