@@ -2573,10 +2573,28 @@
       "posted_at": "2026-12-19T19:25:18.777982",
       "post_id": "102789815016785_1820352740097502",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "What Is Included In Panera Coffee Subscription?",
+      "url": "https://www.fullcoffeeroast.com/what-is-included-in-panera-coffee-subscription/",
+      "guid": "https://www.fullcoffeeroast.com/?p=74442",
+      "posted_at": "2026-12-20T02:45:47.539025",
+      "post_id": "103230134934176_1494956276144979",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Why Your Costco Coffee Tastes Stale and How to Fix It",
+      "url": "https://www.fluentincoffee.com/why-your-costco-coffee-tastes-stale-and-how-to-fix-it/",
+      "guid": "https://www.fluentincoffee.com/?p=5034560",
+      "posted_at": "2026-12-20T02:45:47.539025",
+      "post_id": "102789815016785_1820652033400906",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-19",
-    "Fluent In Coffee": "2026-12-19"
+    "Full Coffee Roast": "2026-12-20",
+    "Fluent In Coffee": "2026-12-20"
   }
 }
