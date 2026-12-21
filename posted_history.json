@@ -2627,10 +2627,28 @@
       "posted_at": "2026-12-20T19:41:16.280703",
       "post_id": "102789815016785_1821526113313498",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "15 High-Protein Coffee Recipes for People Who Actually Go to the Gym",
+      "url": "https://www.fullcoffeeroast.com/15-high-protein-coffee-recipes-for-people-who-actually-go-to-the-gym/",
+      "guid": "https://www.fullcoffeeroast.com/?p=164960",
+      "posted_at": "2026-12-21T03:01:25.444142",
+      "post_id": "103230134934176_1496007902706483",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "James Hoffmann French Press Method \u2014 What He Actually Does",
+      "url": "https://www.fluentincoffee.com/james-hoffmann-french-press-method-what-he-actually-does/",
+      "guid": "https://www.fluentincoffee.com/?p=5034242",
+      "posted_at": "2026-12-21T03:01:25.444142",
+      "post_id": "102789815016785_1821926973273412",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-20",
-    "Fluent In Coffee": "2026-12-20"
+    "Full Coffee Roast": "2026-12-21",
+    "Fluent In Coffee": "2026-12-21"
   }
 }
