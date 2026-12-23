@@ -2717,10 +2717,28 @@
       "posted_at": "2026-12-22T21:09:34.426059",
       "post_id": "102789815016785_1824367893029320",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "What Do Coffee Beans Grow On?",
+      "url": "https://www.fullcoffeeroast.com/what-do-coffee-beans-grow-on/",
+      "guid": "https://www.fullcoffeeroast.com/?p=81843",
+      "posted_at": "2026-12-23T03:57:27.902562",
+      "post_id": "103230134934176_1498190629154877",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "How To Use Breville Espresso Machine? Easy Tips & Tricks",
+      "url": "https://www.fluentincoffee.com/how-to-use-breville-espresso-machine/",
+      "guid": "http://fluent.onpressidium.com/?p=1505415",
+      "posted_at": "2026-12-23T03:57:27.902562",
+      "post_id": "102789815016785_1824687199664056",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-22",
-    "Fluent In Coffee": "2026-12-22"
+    "Full Coffee Roast": "2026-12-23",
+    "Fluent In Coffee": "2026-12-23"
   }
 }
