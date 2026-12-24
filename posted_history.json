@@ -2771,10 +2771,28 @@
       "posted_at": "2026-12-23T20:57:56.711800",
       "post_id": "102789815016785_1825626962903413",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "How to Clean an ESPRO French Press Filter (and Fix a Stiff Plunger)",
+      "url": "https://www.fullcoffeeroast.com/clean-espro-french-press-filter/",
+      "guid": "https://www.fullcoffeeroast.com/?p=165939",
+      "posted_at": "2026-12-24T04:01:14.505540",
+      "post_id": "103230134934176_1499216745718932",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Does Coffee Go Bad? Here\u2019s What You Need To Know",
+      "url": "https://www.fluentincoffee.com/does-coffee-go-bad/",
+      "guid": "http://fluent.onpressidium.com/?p=620",
+      "posted_at": "2026-12-24T04:01:14.505540",
+      "post_id": "102789815016785_1825954766203966",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-23",
-    "Fluent In Coffee": "2026-12-23"
+    "Full Coffee Roast": "2026-12-24",
+    "Fluent In Coffee": "2026-12-24"
   }
 }
