@@ -2879,10 +2879,28 @@
       "posted_at": "2026-12-25T20:59:39.064023",
       "post_id": "102789815016785_1828168189315957",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "7 Tips To Help You Make Coffee Less Bitter",
+      "url": "https://www.fullcoffeeroast.com/make-coffee-less-bitter/",
+      "guid": "https://www.fullcoffeeroast.com/?p=1752",
+      "posted_at": "2026-12-26T03:45:32.096461",
+      "post_id": "103230134934176_1501339388840001",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "What Does The Keurig Strong Button Do And How To Use It",
+      "url": "https://www.fluentincoffee.com/keurig-strong-button/",
+      "guid": "http://fluent.onpressidium.com/?p=1504767",
+      "posted_at": "2026-12-26T03:45:32.096461",
+      "post_id": "102789815016785_1828437085955734",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-25",
-    "Fluent In Coffee": "2026-12-25"
+    "Full Coffee Roast": "2026-12-26",
+    "Fluent In Coffee": "2026-12-26"
   }
 }
