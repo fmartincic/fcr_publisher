@@ -3023,10 +3023,28 @@
       "posted_at": "2026-12-28T18:18:34.210718",
       "post_id": "102789815016785_1831452025654240",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "14 Best Thai Tea Brands To Try",
+      "url": "https://www.fullcoffeeroast.com/best-thai-tea-brands/",
+      "guid": "https://www.fullcoffeeroast.com/?p=48255",
+      "posted_at": "2026-12-29T05:14:08.942456",
+      "post_id": "103230134934176_1504468311860442",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Iced Americano Recipe: Espresso, Water & Ice",
+      "url": "https://www.fluentincoffee.com/how-to-make-an-iced-americano/",
+      "guid": "http://fluent.onpressidium.com/?p=1503314",
+      "posted_at": "2026-12-29T05:14:08.942456",
+      "post_id": "102789815016785_1831922888940487",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-28",
-    "Fluent In Coffee": "2026-12-28"
+    "Full Coffee Roast": "2026-12-29",
+    "Fluent In Coffee": "2026-12-29"
   }
 }
