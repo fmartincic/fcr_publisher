@@ -3059,10 +3059,28 @@
       "posted_at": "2026-12-29T16:04:38.666069",
       "post_id": "102789815016785_1832486378884138",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Starbucks Iced Brown Sugar Oat Milk Shaken Espresso Copycat",
+      "url": "https://www.fullcoffeeroast.com/starbucks-iced-brown-sugar-oat-milk-shaken-espresso-copycat/",
+      "guid": "https://www.fullcoffeeroast.com/?p=165496",
+      "posted_at": "2026-12-30T04:03:27.313206",
+      "post_id": "103230134934176_1505433195097287",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "5 Sweetest Coffee Beans (Naturally Sweet Coffee)",
+      "url": "https://www.fluentincoffee.com/sweetest-coffee-beans/",
+      "guid": "http://fluent.onpressidium.com/?p=3008946",
+      "posted_at": "2026-12-30T04:03:27.313206",
+      "post_id": "102789815016785_1833031352162974",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-29",
-    "Fluent In Coffee": "2026-12-29"
+    "Full Coffee Roast": "2026-12-30",
+    "Fluent In Coffee": "2026-12-30"
   }
 }
