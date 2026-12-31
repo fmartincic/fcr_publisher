@@ -3113,10 +3113,28 @@
       "posted_at": "2026-12-30T21:43:25.490108",
       "post_id": "102789815016785_1833923478740428",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "What Is Turmeric Tea? Answered",
+      "url": "https://www.fullcoffeeroast.com/what-is-turmeric-tea/",
+      "guid": "https://www.fullcoffeeroast.com/?p=42645",
+      "posted_at": "2026-12-31T04:14:59.172449",
+      "post_id": "103230134934176_1506484611658812",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Best Italian Espresso Machine: Our Top 7 Choices",
+      "url": "https://www.fluentincoffee.com/best-italian-espresso-machine/",
+      "guid": "http://fluent.onpressidium.com/?p=2454",
+      "posted_at": "2026-12-31T04:14:59.172449",
+      "post_id": "102789815016785_1834214192044690",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2026-12-30",
-    "Fluent In Coffee": "2026-12-30"
+    "Full Coffee Roast": "2026-12-31",
+    "Fluent In Coffee": "2026-12-31"
   }
 }
