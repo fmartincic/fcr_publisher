@@ -3203,10 +3203,28 @@
       "posted_at": "2027-01-01T16:13:18.571700",
       "post_id": "102789815016785_1836318801834229",
       "post_type": "automated"
+    },
+    {
+      "site": "Full Coffee Roast",
+      "title": "Moka Pot Vs. French Press: Which One Is Best For You?",
+      "url": "https://www.fullcoffeeroast.com/moka-pot-vs-french-press/",
+      "guid": "https://www.fullcoffeeroast.com/?p=87438",
+      "posted_at": "2027-01-02T03:59:00.744795",
+      "post_id": "103230134934176_1508808798093060",
+      "post_type": "automated"
+    },
+    {
+      "site": "Fluent In Coffee",
+      "title": "Melitta Pour-Over Review",
+      "url": "https://www.fluentincoffee.com/melitta-pour-over/",
+      "guid": "http://52.23.101.202/?p=5013495",
+      "posted_at": "2027-01-02T03:59:00.744795",
+      "post_id": "102789815016785_1836843571781752",
+      "post_type": "automated"
     }
   ],
   "last_post_date": {
-    "Full Coffee Roast": "2027-01-01",
-    "Fluent In Coffee": "2027-01-01"
+    "Full Coffee Roast": "2027-01-02",
+    "Fluent In Coffee": "2027-01-02"
   }
 }
